@@ -1,0 +1,3 @@
+- [Good Git workflow](https://help.github.com/articles/what-is-a-good-git-workflow/)
+- [Set up git](https://help.github.com/articles/set-up-git/)
+- [Creating branches](https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/)
